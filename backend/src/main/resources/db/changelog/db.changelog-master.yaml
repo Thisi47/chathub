@@ -1,0 +1,20 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-init
+      author: thiery
+      changes:
+          - sqlFile:
+              path: db/changelog/001-create-user-schema.sql
+              relativeToChangelogFile: false
+              splitStatements: true
+              stripComments: true
+
+  - changeSet:
+      id: 002-create-audit-schema
+      author: thiery
+      changes:
+        - sqlFile:
+            path: db/changelog/002-create-audit-schema.sql
+            relativeToChangelogFile: false
+            splitStatements: true
+            stripComments: true
